@@ -1,0 +1,1 @@
+# faatech7-arch
